@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-freesound",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Browse, search, retrieve Freesound users, packs, sounds. Find similar sounds.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-freesound",
